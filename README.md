@@ -1,41 +1,64 @@
-# Restaurant Management System (C++)  
+# Restaurant Management System (C++)
 
-## 📌 Overview  
-This is a **Restaurant Management System** built in **C++**. It allows users to:  
-- Browse food categories  
-- Select food items   
-- Manage inventory and stock  
-- Apply discounts  
-- Process payments  
+![C++](https://img.shields.io/badge/C%2B%2B-11-00599C?logo=cplusplus&logoColor=white)
+![Console](https://img.shields.io/badge/Interface-Console-informational)
+![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
 
-Designed using **functions, loops, arrays, pointers, and other fundamental C++ concepts**.  
+A console restaurant ordering and billing system written in standard C++. Customers browse a menu by
+category, add items to a cart, get automatic discounts and pay, while stock levels are tracked per item. It was
+built to practise core C++: functions, loops, arrays, pointers and references.
 
----
+## Features
 
-## 🛠 Technologies Used  
-- **C++**  
-- **Functions**  
-- **Loops**  
-- **Arrays**  
-- **Pointers**  
+- **Menu by category:** cold drinks, fast food, sandwiches, desserts and chocolates, shown in formatted
+  tables.
+- **Cart:** pick items and quantities; the running total updates as you go.
+- **Stock tracking:** each item has a stock count that goes down with every order, and items are restocked after each completed payment.
+- **Automatic discounts:** 5% on orders from $30, 10% from $50 and 15% from $100.
+- **Bill and payment:** an itemised bill, payment entry and the change due.
+- **Invalid choices** are caught with a clear message.
 
----
+## Build and run
 
-## 📂 Features  
-✔ **Food Categories & Items** – Organized menu with different food types  
-✔ **Dynamic Pricing** – Prices can be updated anytime  
-✔ **Stock Management** – Tracks available stock for each item  
-✔ **Inventory Management** – Ensures items remain available  
-✔ **Discount System** – Applies discounts to specific items or orders  
-✔ **User-Friendly Interface** – Simple console-based interaction  
+It uses only the standard library, so any C++11 compiler works on Windows, Linux or macOS.
 
----
+**g++ (MinGW, Linux, macOS):**
 
-## 🛠 How to Run  
-1. **Download the files** from this repository.  
-2. Open **Dev-C++** (or any C++ compiler).  
-3. Load the `.cpp` file into the compiler.  
-4. **Compile and Run** the program.  
-5. Follow the on-screen instructions to use the restaurant management system.  
+```bash
+g++ -std=c++11 -O2 -o restaurant Restaurant-Management-System.cpp
+./restaurant          # Windows: restaurant.exe
+```
 
----
+**Visual Studio (Developer Command Prompt):**
+
+```bat
+cl /EHsc /std:c++14 Restaurant-Management-System.cpp
+Restaurant-Management-System.exe
+```
+
+**Dev-C++ / Code::Blocks:** open `Restaurant-Management-System.cpp`, then *Compile & Run*.
+
+## How it works
+
+```
+main ──► handleOrder ──► displaySectionItems ──► selectItem ──► addItemToCart
+                                │
+                                └──► applyDiscount ──► displayBill ──► processPayment
+```
+
+## Project structure
+
+```
+Restaurant-Management-System/
+├── Restaurant-Management-System.cpp   # the whole program
+├── README.md
+└── LICENSE
+```
+
+## Author
+
+**Inshal Raza Rabbani** · [GitHub](https://github.com/Inshal-Rabbani)
+
+## License
+
+[MIT](LICENSE)
