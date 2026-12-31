@@ -6,6 +6,10 @@ A C++ console program that takes orders from a 25-item menu and prints an itemiz
 
 [Source code](Restaurant-Management-System.cpp) · [Discount calculation](Restaurant-Management-System.cpp#L561-L586) · [License](LICENSE)
 
+## Checkout tests
+
+Run `python test_checkout.py` with Python 3 and GCC installed. The test builds the C++ program in a temporary directory, then checks the total and change for one, five and ten pizzas. These cases cover the full price, 5% and 10% discount bands.
+
 ## Try a checkout
 
 Choose **3** for fast food, **12** for pizza, then **5** for the quantity. Enter **N** to finish ordering and **40** to pay.
