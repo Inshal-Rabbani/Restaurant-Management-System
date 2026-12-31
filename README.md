@@ -1,4 +1,6 @@
-# Restaurant Management System
+![Restaurant Management System · C++ · 25 menu items · Tiered discounts](overview.png)
+
+[Build and run](#build-and-run) · [Example order](#try-a-checkout) · [Billing rules](#how-the-bill-works)
 
 A C++ console program that takes orders from a 25-item menu and prints an itemized bill. It checks available stock, applies one discount to the subtotal and returns change after payment.
 
